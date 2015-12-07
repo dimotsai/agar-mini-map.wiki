@@ -7,3 +7,4 @@
 7. Don't forget to forward the port 34343. Check your port if open while your server is running. http://www.yougetsignal.com/tools/open-ports/
 8. Use your public ip to jonnect server. If you can connect with public ip, your friends also can.
 
+Discussion: https://github.com/dimotsai/agar-mini-map/issues/31
